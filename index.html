@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infância Conectada</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar glass">
+        <div class="logo">
+            <img src="MascoteInfancia.png" alt="Mascote Infância Conectada">
+            <span>Infância Conectada</span>
+        </div>
+        <nav>
+            <a href="#projetos">Projetos</a>
+            <a href="#sobre">Sobre Nós</a>
+            <a href="#galeria">Galeria</a>
+            <a href="#parceiros">Parceiros</a>
+            <a href="#doe">Doe</a>
+        </nav>
+    </header>
+
+    <!-- Banner -->
+    <section class="banner">
+        <h1>Levando inclusão digital para todas as crianças</h1>
+    </section>
+
+    <!-- Projetos -->
+    <section id="projetos" class="section glass">
+        <h2>Projetos</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Gamer-IA</h3>
+            </div>
+            <div class="card">
+                <h3>Curso</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre nós -->
+    <section id="sobre" class="section glass">
+        <h2>Sobre Nós</h2>
+        <p>O projeto Infância Conectada busca levar conhecimento e tecnologia a crianças, promovendo inclusão digital e despertando o interesse por programação, robótica e segurança digital.</p>
+    </section>
+
+    <!-- Galeria -->
+    <section id="galeria" class="section glass">
+        <h2>Galeria</h2>
+        <div class="galeria-grid">
+            <div class="foto"></div>
+            <div class="foto"></div>
+            <div class="foto"></div>
+        </div>
+    </section>
+
+    <!-- Parceiros -->
+    <section id="parceiros" class="section glass">
+        <h2>Empresas Parceiras</h2>
+        <div class="parceiros-grid">
+            <div class="parceiro"></div>
+            <div class="parceiro"></div>
+            <div class="parceiro"></div>
+            <div class="parceiro"></div>
+        </div>
+    </section>
+
+    <!-- Doações -->
+    <section id="doe" class="section glass">
+        <h2>Doe</h2>
+        <p>Sua doação ajuda a levar mais tecnologia e oportunidades para crianças carentes.</p>
+        <form id="doacaoForm">
+            <input type="number" placeholder="Valor" required>
+            <input type="text" placeholder="Nome" required>
+            <input type="text" placeholder="CPF" required>
+            <button type="submit">Doar</button>
+        </form>
+    </section>
+
+    <footer class="glass">
+        <p>&copy; 2025 Infância Conectada</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        document.getElementById('doacaoForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert("Obrigado pela sua doação! 💜");
+        });
+    </script>
+</body>
+</html>

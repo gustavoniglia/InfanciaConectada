@@ -1,0 +1,126 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #5b2c83, #4f7ccf);
+    color: white;
+}
+
+/* Glassmorphism */
+.glass {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: top;
+    padding: 10px 30px;
+}
+.navbar .logo {
+    display: flex;
+    align-items: center;
+}
+.navbar .logo img {
+    height: 50px;
+    margin-right: 10px;
+}
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+/* Banner */
+.banner {
+    height: 600px;
+    background: url('./banner.png') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.banner h1 {
+    font-size: 2rem;
+    background: rgba(0,0,0,0.4);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Seções */
+.section {
+    margin: 40px auto;
+    max-width: 1000px;
+    text-align: center;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.card {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 20px;
+    border-radius: 15px;
+    width: 150px;
+}
+
+/* Galeria */
+.galeria-grid {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.foto {
+    width: 100px;
+    height: 100px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 10px;
+}
+
+/* Parceiros */
+.parceiros-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.parceiro {
+    width: 80px;
+    height: 80px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 50%;
+}
+
+/* Formulário */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+input, button {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    width: 200px;
+}
+button {
+    background-color: #6a5acd;
+    color: white;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #5b4bb7;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 15px;
+}
